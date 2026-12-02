@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-02",
+    "file": "2026-12-02.mp4",
+    "title": "Tutto per il tuo pet cani e gatti felici",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18126193639936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "Hl63-hTnleg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "file": "2026-12-01.mp4",
     "title": "Lui ti da tutto tu dagli il meglio",
