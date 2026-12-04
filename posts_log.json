@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-04",
+    "file": "2026-12-04.mp4",
+    "title": "Il tuo gatto beve troppo poco?",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18126466591936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "qQ2zamFED18"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "file": "2026-12-03.mp4",
     "title": "Con questo caldo soffre anche lui",
