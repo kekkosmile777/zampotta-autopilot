@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-05",
+    "file": "2026-12-05.mp4",
+    "title": "Mangia di fretta? rallenta il pasto",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18126567541936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "4TJ4GF-Rt0c"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "file": "2026-12-04.mp4",
     "title": "Il tuo gatto beve troppo poco?",
