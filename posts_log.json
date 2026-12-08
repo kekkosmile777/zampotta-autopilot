@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-08",
+    "file": "2026-12-08.mp4",
+    "title": "Passeggiate roventi? rinfrescalo subito",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18126798121936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "w_BxF7UGf3A"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "file": "2026-12-06.mp4",
     "title": "Peli ovunque? rimuovili coccolando",
