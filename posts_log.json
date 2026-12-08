@@ -6,6 +6,23 @@
     "results": [
       {
         "channel": "instagram",
+        "status": "published",
+        "id": "18135699343809791"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "b3MUDoVLk8c"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "file": "2026-12-08.mp4",
+    "title": "Passeggiate roventi? rinfrescalo subito",
+    "results": [
+      {
+        "channel": "instagram",
         "status": "error",
         "error": "Instagram media in ERROR: {'id': '18126798121936351', 'status_code': 'ERROR'}"
       },
