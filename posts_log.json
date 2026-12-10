@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-10",
+    "file": "2026-12-10.mp4",
+    "title": "Caldo record 3 modi per rinfrescarlo",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18127038376936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "jfoiz5A8IIY"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "file": "2026-12-08.mp4",
     "title": "Passeggiate roventi? rinfrescalo subito",
