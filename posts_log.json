@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-12",
+    "file": "2026-12-12.mp4",
+    "title": "Asfalto bollente lui ha la sua oasi",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18127296055936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "51oYn1VKcWs"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "file": "2026-12-11.mp4",
     "title": "Il tuo micio merita il meglio",
