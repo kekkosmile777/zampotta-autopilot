@@ -6,6 +6,23 @@
     "results": [
       {
         "channel": "instagram",
+        "status": "published",
+        "id": "18134025052838809"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "_Ocbzv9MHJ4"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "file": "2026-12-16.mp4",
+    "title": "Tutto per il tuo pet cani e gatti felici",
+    "results": [
+      {
+        "channel": "instagram",
         "status": "error",
         "error": "Instagram media in ERROR: {'id': '18127790359936351', 'status_code': 'ERROR'}"
       },
