@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-21",
+    "file": "2026-12-21.mp4",
+    "title": "Zampe sporche? pulite in 10 secondi",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18128403733936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "CHKnghamHOo"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "file": "2026-12-20.mp4",
     "title": "Peli ovunque? rimuovili coccolando",
