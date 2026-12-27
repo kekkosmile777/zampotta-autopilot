@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-27",
+    "file": "2026-12-27.mp4",
+    "title": "Kit Estate Fresca per cani e gatti",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18129114502936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "onrSeIQfS0A"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "file": "2026-12-26.mp4",
     "title": "Asfalto bollente lui ha la sua oasi",
