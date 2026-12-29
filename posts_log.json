@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-29",
+    "file": "2026-12-29.mp4",
+    "title": "Lui ti da tutto tu dagli il meglio",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18129350653936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "ic8AZYSdTQQ"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "file": "2026-12-28.mp4",
     "title": "Nuovi prodotti ogni settimana",
