@@ -1,5 +1,22 @@
 [
   {
+    "date": "2027-01-01",
+    "file": "2027-01-01.mp4",
+    "title": "Con questo caldo soffre anche lui",
+    "results": [
+      {
+        "channel": "instagram",
+        "status": "error",
+        "error": "Instagram media in ERROR: {'id': '18129754924936351', 'status_code': 'ERROR'}"
+      },
+      {
+        "channel": "youtube",
+        "status": "published",
+        "id": "PfhKz_escBg"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "file": "2026-12-31.mp4",
     "title": "Con questo caldo soffre anche lui",
